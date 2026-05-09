@@ -76,7 +76,10 @@ npm run nutation
 
 
 Diagrame:
-Validare Buget
+Validare Buget:
+
 <img width="810" height="726" alt="image" src="https://github.com/user-attachments/assets/b4998f44-1587-4fdc-9743-33ef89d6c7dc" />
+
 Validare Tranzactie:
+
 <img width="761" height="1471" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/e5e1722a-6567-45d4-ac7e-468595fb1b39" />
