@@ -86,9 +86,11 @@ Validare Tranzactie:
 
 
 Teste rulate inital:
+
 <img width="631" height="769" alt="image" src="https://github.com/user-attachments/assets/1761dbc9-6b89-49b8-9a64-80d6c0563672" />
 
 Coverage:
+
 <img width="684" height="890" alt="image" src="https://github.com/user-attachments/assets/097eb30e-9765-404a-bc1a-95b622b6b5b4" />
 
 <img width="901" height="195" alt="image" src="https://github.com/user-attachments/assets/3e4206ae-fd3a-4bc2-9d50-8ce836c3d8a0" />
@@ -100,5 +102,17 @@ Mutation:
 
 
 Teste rulate dupa acoperirea cazurilor gasite de generatorul de mutanti:
+
+Coverage:
+
+<img width="731" height="315" alt="image" src="https://github.com/user-attachments/assets/4cbe6d9b-04a1-49b5-aa53-320698783eb6" />
+
+
+<img width="1915" height="254" alt="image" src="https://github.com/user-attachments/assets/19a4ccad-94d2-47e6-ae66-cc7f8e0f0958" />
+
+
+Mutation:
+
+<img width="1716" height="454" alt="image" src="https://github.com/user-attachments/assets/27898742-de9f-4712-b995-d861b01b7b19" />
 
 
