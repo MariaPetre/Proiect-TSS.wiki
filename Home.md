@@ -83,3 +83,22 @@ Validare Buget:
 Validare Tranzactie:
 
 <img width="761" height="1471" alt="Untitled Diagram" src="https://github.com/user-attachments/assets/e5e1722a-6567-45d4-ac7e-468595fb1b39" />
+
+
+Teste rulate inital:
+<img width="631" height="769" alt="image" src="https://github.com/user-attachments/assets/1761dbc9-6b89-49b8-9a64-80d6c0563672" />
+
+Coverage:
+<img width="684" height="890" alt="image" src="https://github.com/user-attachments/assets/097eb30e-9765-404a-bc1a-95b622b6b5b4" />
+
+<img width="901" height="195" alt="image" src="https://github.com/user-attachments/assets/3e4206ae-fd3a-4bc2-9d50-8ce836c3d8a0" />
+
+
+Mutation:
+
+<img width="1623" height="510" alt="image" src="https://github.com/user-attachments/assets/2fbb4ff5-98b0-4a87-96fb-aa4d7eb81fbd" />
+
+
+Teste rulate dupa acoperirea cazurilor gasite de generatorul de mutanti:
+
+
