@@ -1,8 +1,9 @@
-# Expense / Budget Tracker in Vanilla JavaScript
+Nume proiect: Expense / Budget Tracker in Vanilla JavaScript
+Nume student: Petre Maria
 
 Aplicatie web pentru administrarea unui buget lunar, a veniturilor si cheltuielilor. Proiectul este facut in Vanila Javascript, pentru teste am folosit Jest si Stryker
 
-## Functionalitati implementate
+Functionalitati implementate
 
 - validarea bugetului
 - validarea tranzactiilor
@@ -13,9 +14,7 @@ Aplicatie web pentru administrarea unui buget lunar, a veniturilor si cheltuieli
 - formatarea valorilor monetare
 
 Strategii de testare utilizate
-Black-box Testing
-
-Testele black-box au fost realizate pe baza specificațiilor aplicatiei, fara analizarea implementarii interne.
+Black-box Testing realizat pe baza specificatiilor, nu a codului.
 
 Equivalence Partitioning
 Au fost create clase de echivalenta valide si invalide pentru:
@@ -49,8 +48,7 @@ Au fost validate:
 - categorii invalide
 - date invalide
 
-White-box Testing
-White-box testing a fost realizat utilizand rapoartele de coverage generate de Jest/Istanbul.
+White-box Testing a fost realizat utilizand rapoartele de coverage generate de Jest.
 
 Au fost analizate:
 - Statement Coverage
