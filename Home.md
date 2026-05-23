@@ -1,6 +1,7 @@
 Nume proiect: Expense / Budget Tracker in Vanilla JavaScript
 
 Nume student: Petre Maria
+Tema: T4 Testare unitara in Javascript 
 
 Aplicatie web pentru administrarea unui buget lunar, a veniturilor si cheltuielilor. Proiectul este facut in Vanila Javascript, pentru teste am folosit Jest si Stryker
 
